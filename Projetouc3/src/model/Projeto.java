@@ -36,4 +36,17 @@ public class Projeto {
     public String toString() {
         return "Projeto: " + nome + " | Status: " + status + " | Gerente: " + gerente.getNome();
     }
+ 
+    // Atributo
+    private List<Equipe> equipes = new ArrayList<>();
+
+    // Método para adicionar equipe
+    public void adicionarEquipe(Equipe equipe) {
+        equipes.add(equipe);
+    }
+
+    // Getter
+    public List<Equipe> getEquipes() {
+        return equipes;
+    }
 }
